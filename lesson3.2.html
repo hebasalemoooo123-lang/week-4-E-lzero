@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>List Styling</title>
+  <style>
+    body {
+      background-color: #eee;
+      font-family: Arial, sans-serif;
+    }
+
+    .main {
+      width: 400px;
+      margin: 20px auto; /* توسيط */
+      background-color: #ddd;
+      padding: 20px;
+    }
+
+    .main > li {
+      list-style: none;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    ol, ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    ol li,
+    ul li {
+      background-color: #fff;
+      margin-bottom: 10px;
+      padding: 10px;
+    }
+
+    /* HTML section */
+    .html ol {
+      list-style-type: decimal;
+    }
+
+    /* CSS section */
+    .css ol {
+      list-style-type: upper-roman;
+    }
+
+    /* JavaScript section */
+    .js ul {
+      list-style-type: circle;
+    }
+  </style>
+</head>
+<body>
+
+<ul class="main">
+  <li class="html">
+    HTML
+    <ol start="10">
+      <li>Slim</li>
+      <li>Pugjs</li>
+      <li>HAML</li>
+    </ol>
+  </li>
+
+  <li class="css">
+    CSS
+    <ol start="10">
+      <li>SASS</li>
+      <li>LESS</li>
+      <li>PostCSS</li>
+    </ol>
+  </li>
+
+  <li class="js">
+    JavaScript
+    <ul>
+      <li>Vuejs</li>
+      <li>Sveltejs</li>
+    </ul>
+  </li>
+</ul>
+
+</body>
+</html>
